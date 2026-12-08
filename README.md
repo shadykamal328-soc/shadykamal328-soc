@@ -4,7 +4,7 @@
 
 I triage alerts, read logs and write up what happened. I trained for 250 hours in a SOC program at **Telecom Egypt (WE)** and built **MedaShield SOC**, an AI-powered SOC platform for hospital networks.
 
-🌐 **Portfolio:** https://shadykamal328-soc.github.io/  
+🌐 **Portfolio:** https://shadykamal328-soc.github.io/ · 📄 [CV](https://shadykamal328-soc.github.io/assets/Shady_Kamal_CV_SOC_Analyst.pdf)  
 💼 **LinkedIn:** https://www.linkedin.com/in/shady-kamal-19682a25b
 
 #### 🔧 Toolkit
@@ -13,7 +13,7 @@ I triage alerts, read logs and write up what happened. I trained for 250 hours i
 #### 🛡️ Featured work
 | Project | What it is |
 |---|---|
-| [MedaShield SOC](https://github.com/shadykamal328-soc/MedaShield-SOC) | AI-powered SOC for hospitals: Splunk + Suricata + ML-NIDS (92% accuracy), FastAPI backend, Next.js dashboard, Docker. Graduation project, graded Excellent. |
+| [MedaShield SOC](https://github.com/shadykamal328-soc/MedaShield-SOC) | AI-powered SOC for hospitals: Splunk SIEM with 19 correlation rules, Suricata IDS, OPNsense segmentation and a Random Forest anomaly detector (95% accuracy, 0.97 ROC-AUC). Graduation project, graded Excellent. |
 | [Conti Ransomware IR](https://github.com/shadykamal328-soc/conti-ransomware-incident-response) | End-to-end DFIR case study in Splunk over Sysmon, Windows Security and IIS logs, mapped to MITRE ATT&CK. |
 | [CyberDefenders](https://github.com/shadykamal328-soc/cyberdefenders) | Blue Team lab investigations and write-ups. |
 
