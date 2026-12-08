@@ -1,0 +1,21 @@
+### Hi, I'm Shady Kamal 👋
+
+**SOC Analyst (Tier 1) · Blue Team & DFIR** — Cairo, Egypt · open to on-site, hybrid or remote roles.
+
+I triage alerts, read logs and write up what happened. I trained for 250 hours in a SOC program at **Telecom Egypt (WE)** and built **MedaShield SOC**, an AI-powered SOC platform for hospital networks.
+
+🌐 **Portfolio:** https://shadykamal328-soc.github.io/  
+💼 **LinkedIn:** https://www.linkedin.com/in/shady-kamal-19682a25b
+
+#### 🔧 Toolkit
+`Splunk` `IBM QRadar` `Elastic` `Suricata` `Sysmon` `Wireshark` `MITRE ATT&CK` `Python` `FastAPI` `Next.js` `Docker` `Linux`
+
+#### 🛡️ Featured work
+| Project | What it is |
+|---|---|
+| [MedaShield SOC](https://github.com/shadykamal328-soc/MedaShield-SOC) | AI-powered SOC for hospitals: Splunk + Suricata + ML-NIDS (92% accuracy), FastAPI backend, Next.js dashboard, Docker. Graduation project, graded Excellent. |
+| [Conti Ransomware IR](https://github.com/shadykamal328-soc/conti-ransomware-incident-response) | End-to-end DFIR case study in Splunk over Sysmon, Windows Security and IIS logs, mapped to MITRE ATT&CK. |
+| [CyberDefenders](https://github.com/shadykamal328-soc/cyberdefenders) | Blue Team lab investigations and write-ups. |
+
+#### 📜 Certifications
+TryHackMe SOC Level 1 · Cisco Network Defense · Cisco Intro to Cybersecurity · GRC Fundamentals (Hunters 404) · SEC504 & eCIR prep (Netriders) · Huawei HCIA Datacom
