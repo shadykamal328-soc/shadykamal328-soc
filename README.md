@@ -6,7 +6,8 @@ I triage alerts, read logs and write up what happened. I trained for 250 hours i
 
 🌐 **Portfolio:** https://shadykamal328-soc.github.io/ · 📄 [CV](https://shadykamal328-soc.github.io/assets/Shady_Kamal_CV_SOC_Analyst.pdf)  
 💼 **LinkedIn:** https://www.linkedin.com/in/shady-kamal-19682a25b  
-🎯 **TryHackMe:** [shadykamal328](https://tryhackme.com/p/shadykamal328) · top 3% · 135 rooms · 26 badges · Gold league
+🎯 **TryHackMe:** [shadykamal328](https://tryhackme.com/p/shadykamal328) · top 3% · 135 rooms · 26 badges · Gold league  
+🛡️ **CyberDefenders:** [shadykamal328](https://cyberdefenders.org/p/shadykamal328/) · [lab write-ups](https://github.com/shadykamal328-soc/cyberdefenders)
 
 [![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/shadykamal328.png)](https://tryhackme.com/p/shadykamal328)
 
