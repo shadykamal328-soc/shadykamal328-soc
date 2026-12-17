@@ -17,7 +17,7 @@ I triage alerts, read logs and write up what happened. I trained for 250 hours i
 #### 🛡️ Featured work
 | Project | What it is |
 |---|---|
-| [MedaShield SOC](https://github.com/shadykamal328-soc/MedaShield-SOC) | AI-powered SOC for hospitals: Splunk SIEM with 19 correlation rules, Suricata IDS, OPNsense segmentation and an ML intrusion detector (Random Forest, selected over XGBoost and Logistic Regression; 92% accuracy). Graduation project, graded Excellent. |
+| [MedaShield SOC](https://github.com/shadykamal328-soc/MedaShield-SOC) | AI-powered SOC for hospitals: Splunk SIEM with 19 correlation rules, Suricata IDS, OPNsense segmentation and an ML intrusion detector (Random Forest, selected over XGBoost and Logistic Regression; 95% accuracy, 0.97 ROC-AUC). Graduation project, graded Excellent. |
 | [Conti Ransomware IR](https://github.com/shadykamal328-soc/conti-ransomware-incident-response) | End-to-end DFIR case study in Splunk over Sysmon, Windows Security and IIS logs, mapped to MITRE ATT&CK. |
 | [SOC Simulator: Phishing Unfolding](https://github.com/shadykamal328-soc/soc-simulator-phishing-unfolding) | Tier 1 triage of ~32 alerts in Splunk: traced a phishing ZIP to a fileless reverse shell, share theft and DNS exfiltration; escalated with IOCs and MITRE mapping, closed the noise as false positives. Investigated in about 75 minutes. |
 | [Advent of Cyber 2026](https://github.com/shadykamal328-soc/advent-of-cyber-2026) | Daily TryHackMe investigation reports written from a SOC analyst's point of view (no answers or flags). |
